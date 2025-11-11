@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revize</title>
+    <link rel="stylesheet" href="\style.css" />
+  </head>
+  <body>
+    <div id="customizer-app">
+      <main>
+        <!-- Displays Umberlla Preview-->
+        <div id="preview-section">
+          <div id="umbrella-container">
+            <img
+              id="umbrella-image"
+              src="\umbrellaImages\umbrella-red.png"
+              alt="Customizable Umbrella"
+              width="200px"
+              height="200px"
+            />
+
+            <img
+              id="logo-preview"
+              src=""
+              alt="Brand Logo Preview"
+              style="display: none"
+            />
+            <div id="loader-container" class="hidden">
+              <img
+                id="loader-icon"
+                src="\images\loader_icon.svg"
+                alt="Loading"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- Select Umbrella color and upload logo -->
+        <div id="options-section">
+          <h2>Custom Umbrella</h2>
+          <div id="color-swatches"></div>
+          <div>
+            <h3>Customize your umbrella</h3>
+            <h5>Upload a logo for an instant preview</h5>
+            <p>.png and .jpg Files only, Max File size is 5MB</p>
+          </div>
+          <div id="custom-logo-uploader">
+            <div id="uploader">
+              <label for="logo-uploader">
+                <span style="padding-right: 5px; cursor: pointer"
+                  ><img src="\images\upload_icon.svg" alt="logo"
+                /></span>
+                <span style="cursor: pointer"> UPLOAD LOGO</span></label
+              >
+              <input type="file" id="logo-uploader" accept="image/*" required />
+            </div>
+            <div>
+              <button id="reset-logo" style="display: none">
+                <span class="close-icon">&times;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="\script.js"></script>
+  </body>
+</html>
